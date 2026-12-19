@@ -1,0 +1,7 @@
+streamlit
+openai
+python-dotenv
+PyPDF2
+streamlit
+python-dotenv
+openai>=1.0.0
